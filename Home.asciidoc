@@ -1,7 +1,8 @@
-[source,xml]
+[source,xml,subs="verbatim,attributes"]
 ----
-<section>
-  <title>Section Title</title> <!--1-->
-</section>
+<dependency>
+  <groupId>org.asciidoctor</groupId>
+  <artifactId>asciidoctor-java-integration</artifactId>
+  <version>{version}</version>
+</dependency>
 ----
-<1> The section title is required.
