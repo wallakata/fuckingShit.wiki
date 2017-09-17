@@ -1,1 +1,1 @@
-Visit our "parent company (Example Corporation)":http://example.com.
+Visit our "parent company (Example Corpo\"ration)":http://example.com.
