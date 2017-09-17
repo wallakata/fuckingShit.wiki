@@ -1,1 +1,2 @@
-{{foo.png}}
+{{http://walla.com}}
+
