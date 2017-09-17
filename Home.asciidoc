@@ -1,1 +1,0 @@
-video::http://techslides.com/demos/sample-videos/small.mp4[]
