@@ -1,5 +1,0 @@
-<a href="javascript:aaaa" >aaa</a>
-
-<div calss=aaa>asd</div>
- :+1: 
-<div charset=aaa>xxxxx</div>
