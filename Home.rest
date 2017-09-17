@@ -1,1 +1,5 @@
-*``double back-quotes``oio*
+.. image:: images/biohazard.png
+   :height: 100
+   :width: 200
+   :scale: 50
+   :alt: alternate text
