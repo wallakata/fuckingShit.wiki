@@ -1,5 +1,10 @@
-http://discuss.asciidoctor.org[Discuss Asciidoctor, role="external", window="_blank"]
+image::sunset.jpg[]
 
-http://discuss.asciidoctor.org[Discuss Asciidoctor^]
+image::sunset.jpg[Sunset]
 
-http://example.org["Google, Yahoo, Bing^", role="teal"]
+.A mountain sunset
+[#img-sunset]
+[caption="Figure 1: ",link=http://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,300,200]
+
+image::http://asciidoctor.org/images/octocat.jpg[GitHub mascot]
