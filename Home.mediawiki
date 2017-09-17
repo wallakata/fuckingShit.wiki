@@ -1,5 +1,5 @@
-ddd
-{{http://walla.com}}
+!!!wikitext
+{{foo.png}}
 
-ddd
-
+!!!html
+<img src="http://walla.com">
