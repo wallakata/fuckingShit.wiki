@@ -1,5 +1,3 @@
-!!!wikitext
-{{foo.png}}
-
-!!!html
-<img src="http://walla.com">
+Start each line with a space.
+ Text is '''preformatted''' and
+ ''markups'' '''''can''''' be done.
