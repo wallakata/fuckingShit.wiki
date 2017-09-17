@@ -1,10 +1,1 @@
-image::sunset.jpg[]
-
-image::sunset.jpg[Sunset]
-
-.A mountain sunset
-[#img-sunset]
-[caption="Figure 1: ",link=http://www.flickr.com/photos/javh/5448336655]
-image::sunset.jpg[Sunse"asdt,300,200]
-
-image::http://asciidoctor.org/images/octocat.jpg[GitHub mascot]
+video::rPQoq7ThGAU[youtube]
