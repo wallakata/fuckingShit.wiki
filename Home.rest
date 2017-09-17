@@ -1,4 +1,4 @@
-image:: images/biohazard.png
+.. image:: images/biohazard.png
    :height: 100
    :width: 200
    :scale: 50
