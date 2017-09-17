@@ -1,5 +1,1 @@
-.. image:: images/biohazard.png#"a
-   :height: 100
-   :width: 200
-   :scale: 50
-   :alt: alterna"te text
+<div class="document">\n</div>
