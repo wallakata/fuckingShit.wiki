@@ -1,6 +1,2 @@
-= My Document's Title
-Doc Writer <doc.writer@asciidoctor.org>
-v1.0, 2014-01-01
-:toc:
-:imagesdir: assets/images
-:homepage: http://asciidoctor.org
+[#primitives-nulls]
+== Primitive types and null values
