@@ -1,1 +1,1 @@
-p<. align left
+p(. Left pad 1em.
