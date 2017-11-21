@@ -1,3 +1,3 @@
 <?xml version="1.0"?>
-<!DOCTYPE div [<!ENTITY amp "Jo Smith">]> <div>&amp;</div>
+<!DOCTYPE div [<!ENTITY aamp "Jo Smith">]> <div>&aamp;</div>
 <img src=aaa>
