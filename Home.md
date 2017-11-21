@@ -10,3 +10,5 @@
 <xs:complexType name="someComplexType">
   <xs:attribute ref="code"/>
 </xs:complexType>
+]
+<!-- blablabla -->
