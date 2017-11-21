@@ -1,3 +1,12 @@
 <?xml version="1.0"?>
-<!DOCTYPE div [<!ENTITY aamp "Jo Smith">]> <div>&aamp;</div>
-<img src=aaa>
+<xs:attribute name="code">
+  <xs:simpleType>
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z][A-Z]"/>
+    </xs:restriction>
+  </xs:simpleType>
+</xs:attribute>
+
+<xs:complexType name="someComplexType">
+  <xs:attribute ref="code"/>
+</xs:complexType>
