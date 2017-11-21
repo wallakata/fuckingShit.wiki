@@ -1,4 +1,3 @@
-<p><? xmlesheet type=text/xsl\" href=\"foo.xsl\"?><p>
-<div class="language-python	sss">aszxc</div>a
-<p></p>
-<?xmlas balbal="-->">
+<?xml version="1.0"?>
+<!DOCTYPE div [<!ENTITY amp "Jo Smith">]> <div>&amp;</div>
+<img src=aaa>
