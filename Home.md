@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <!DOCTYPE EXAMPLE SYSTEM "example.dtd" [
- <!ENTITY xml "Extensible Markup Language">
+ <!ENTITY amp "Extensible Markup Language">
  ]>
  <div>
     &xml;
