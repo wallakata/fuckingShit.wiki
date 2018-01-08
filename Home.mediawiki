@@ -4,4 +4,6 @@ function fancyAlert(arg) {
     $.facebox({div:'#foo'})
   }
 }
+
+// no <a> are allowed.</a>
 ```
