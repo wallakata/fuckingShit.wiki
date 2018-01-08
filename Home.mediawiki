@@ -8,4 +8,4 @@ function fancyAlert(arg) {
 // no <a> are allowed.</a>
 ```
 
-<del>heyyy</del>
+<del><a>sdfsdf</a>heyyy</del>
