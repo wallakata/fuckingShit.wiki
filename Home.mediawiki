@@ -7,3 +7,5 @@ function fancyAlert(arg) {
 
 // no <a> are allowed.</a>
 ```
+
+<del>heyyy</del>
